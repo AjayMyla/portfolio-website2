@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajay Myla | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Ajay</h2>
+    <ul>
+        <li><a href="#profile">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="toggleMode">🌙</button>
+</nav>
+
+<!-- HERO -->
+<header>
+    <h1>Hi, I'm Ajay 👋</h1>
+    <p>Building clean & modern websites</p>
+</header>
+
+<!-- PROFILE -->
+<section id="profile" class="card">
+    <img src="profile.jpg" alt="Profile Photo">
+    <p>
+        I'm an aspiring web developer passionate about creating modern, responsive websites.
+        Currently learning and building real-world projects.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="card">
+    <h2>Skills</h2>
+    <div class="tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Responsive Design</span>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="portfolio" class="card">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Weather App</h3>
+        <p>Real-time weather dashboard using API</p>
+    </div>
+
+    <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>Modern responsive personal website</p>
+    </div>
+
+    <div class="project">
+        <h3>Calculator</h3>
+        <p>JavaScript-based calculator</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="card">
+    <h2>Contact Me</h2>
+
+    <form id="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message 🚀</button>
+    </form>
+
+    <p id="status"></p>
+
+    <div class="social">
+        <a href="https://github.com/ajaymyla" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/ajaymyla" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin"></i>
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Ajay Myla</p>
+</footer>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
